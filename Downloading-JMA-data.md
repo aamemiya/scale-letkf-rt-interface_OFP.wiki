@@ -1,7 +1,7 @@
 
 JMA MSM model forecast and precipitation observation/nowcasting data sets can be used for the reference. 
 
-### MSM forecast data 
+## MSM forecast data 
 
 MSM is the operational regional mesoscale model developed by JMA.
 The model configuration is summarized [here(pdf file)](http://www.jma.go.jp/jma/kishou/books/nwptext/51/appendix_A.pdf).
@@ -14,7 +14,7 @@ The file contains hourly surface data and 3-hourly pressure coordinate three dim
 The original NetCDF and converted GrADS-format data is saved into `<INTERFACE-TOP-DIR>/external/msm/YYYYMMDDHH`.  
 The images are saved into `<INTERFACE-TOP-DIR>/external/msm/YYYYMMDDHH/plot`.
 
-### Precipitation data
+## Precipitation data
 
 JMA provides a couple of precipitation observation/forecast data sets through [Japan Meteorological Business Support Center](http://www.jmbsc.or.jp/jp/).  
 For the verification of precipitation forecast in different timescales, two different JMA datasets can be used. 
