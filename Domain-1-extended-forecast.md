@@ -1,6 +1,7 @@
+The extended forecast up to 5 days ahead can be performed separately from the main system. 
+This is currently displayed on [the demonstration screen](http://daweb.r-ccs27.riken.jp/~amemiya/scale/mapwall.php) in the lab room.
+
 ## Overview
-
-
 
 |  | Domain 1 | 
 | --- | --- | 
@@ -14,16 +15,16 @@
 | Forecast length | **5 days** | 
 | Boundary data | [NCEP GFS analysis and forecast](Downloading-NCEP-GFS-and-PREPBUFR-data) |
 
-## Start a 6-hour analysis cycle from an existing initial condition
-The script `admin_cycle.sh` is dedicated to run a single forecast.  
+## Start a single forecast 
+The script `admin_fcst_d1_ext.sh` is dedicated to run a single forecast.  
 Specify initial time (format: YYYY-MM-DD HH:MM:SS).
 
-     nohup admin_fcst_d1-2.sh "2019-10-10 00:00:00" &
+     nohup admin_fcst_d1_ext.sh "2019-10-10 00:00:00" &
 
-Progress is recorded in a log file `admin_fcst_d1-2.log`.
+Progress is recorded in a log file `admin_fcst_d1_ext.log`.
 
 ## Automatic run
-`auto_fcst_d1-2.sh` is dedicated to the automatic realtime execution of domain 1 and 2 forecasts. 
-This automatically calls `admin_fcst_d1-2.sh` recursively when the initial domain 1 analysis gets ready. 
+`auto_fcst_d1_ext.sh` is dedicated to the automatic realtime execution of domain 1 extended forecasts. 
+This automatically calls `admin_fcst_d1.sh` recursively when the initial domain 1 analysis gets ready. 
 
-     nohup auto_fcst_d1-2.sh &> auto_fcst_d1-2.log & 
+     nohup auto_fcst_d1_ext.sh &> auto_fcst_d1_ext.log & 
