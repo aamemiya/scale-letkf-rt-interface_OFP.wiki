@@ -32,7 +32,7 @@ There are several data processing scripts called in `get_ncep_gfs.sh` after down
     `run/wps/convert.sh` and `run/wrf/convert.sh` execution sections. *This step is not necessary if using GrADS-format 
     input for the SCALE-LETKF.*
     
-    The WRF-format data are saved into `<DATA_DIR_FOR_SCALE-LETKF>/ncepgfs_wrf/`.
+    The WRF-format data are saved into `<INTERFACE_TOP_DIR>/ncepgfs_wrf/`.
 -->
 
 - **`run/grads/convert.sh`: Generate GrADS ctl file for the NCEP grib2-format files**
