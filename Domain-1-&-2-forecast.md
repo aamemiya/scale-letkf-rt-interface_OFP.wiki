@@ -1,7 +1,7 @@
 ## Overview
 | | | |
-|  | Domain 1 | Domain 2 |
 | --- | --- | --- |
+|  | Domain 1 | Domain 2 |
 | Target area | Japan | SW Japan |
 | Map projection | Lambert | Lambert |
 | dx | 18 km | 6 km |
