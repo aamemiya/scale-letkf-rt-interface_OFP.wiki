@@ -6,7 +6,7 @@ No user registration is required.
 
 ### Prerequisite
 
-You need to have the path to wgrib2, GrADS and [NCEP BUFRLIB](https://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/). 
+You need proper path to [wgrib2](https://www.cpc.ncep.noaa.gov/products/wesley/wgrib2/), [GrADS](http://cola.gmu.edu/grads/) and [NCEP BUFRLIB](https://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/). 
 See [sample environment variables](https://github.com/aamemiya/scale-letkf-rt-interface_OFP/blob/master/source_example). 
 
 ### NCEP GFS model data
