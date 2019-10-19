@@ -6,7 +6,7 @@ SCALE-LETKF realtime system on Oakforest-PACS
 
 **external data**  
 [NCEP GFS and PREPBUFR]()  
-[JMA]()  
+[JMA MSM and precipitation]()  
 **analysis cycle**  
 [D1 analysis]()  
 **forecast**  
