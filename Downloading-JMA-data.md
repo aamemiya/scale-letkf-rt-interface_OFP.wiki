@@ -19,7 +19,7 @@ The images are saved into `<INTERFACE-TOP-DIR>/external/msm/YYYYMMDDHH/plot`.
 JMA provides a couple of precipitation observation/forecast data sets through [Japan Meteorological Business Support Center](http://www.jmbsc.or.jp/jp/).  
 For the verification of precipitation forecast in different timescales, two different JMA datasets can be used. 
 
- - **analysis / forecast**  
+### analysis / forecast  
 The JMA precipitation analysis/forecast data is suitable for a reference for precipitation **in hourly timescale.** 
 The analysis is obtained from multiple observation including radar and ground-based observation network. The forecast is the combination of nowcasting based on motion vector and a 1-km resolution NWP model forecast (LFM). 
 This data corresponds to [this page] (https://www.jma.go.jp/jp/kaikotan/index.html) in the JMA website.
@@ -38,7 +38,7 @@ The scripts `data/JMA_precip/draw/grads/plot_{anal,fcst}.sh` make plots of analy
 
 The current plot is displayed at [realtime fcst_d2 quicklook](http://daweb.r-ccs27.riken.jp/~amemiya/scale/fcst_d2.php).
 
-- **radar / nowcast**  
+### radar / nowcast  
 The JMA precipitation radar/nowcast data is suitable for a reference for localized precipitation in **a timescale shorter than an hour.** 
 The radar product is made from multiple JMA radar data and QC-ed. The data has been converted to precipitation rate (mm/h) unit.
 
