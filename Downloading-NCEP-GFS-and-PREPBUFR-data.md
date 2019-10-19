@@ -4,12 +4,12 @@ The data is automatically downloaded every 6 hours.
 Original data is available at NCEP NOMAD ([https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod](https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod)) in wgrib2 format. 
 No user registration is required.
 
-### Prerequisite
+## Prerequisites
 
 You need proper path to [wgrib2](https://www.cpc.ncep.noaa.gov/products/wesley/wgrib2/), [GrADS](http://cola.gmu.edu/grads/) and [NCEP BUFRLIB](https://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/). 
 See [sample environment variables](https://github.com/aamemiya/scale-letkf-rt-interface_OFP/blob/master/source_example). 
 
-### NCEP GFS model data
+## NCEP GFS model data
 
 *(copyed from [Guo-Yuan Lien's description](https://github.com/aamemiya/scale-letkf-rt-interface/blob/previous/scale-letkf-rt/README.md))*
 
@@ -55,7 +55,7 @@ There are several data processing scripts called in `get_ncep_gfs.sh` after down
 
     The GrADS-format data are saved into `<INTERFACE_TOP_DIR>/external/ncepgfs_grads/`.
 
-### PREPBUFR decoder
+## PREPBUFR decoder
 
 In `ncepobs_gdas` directory, the `get_ncep_obs.sh` script is used to download the NCEP GDAS PREPBUFR data. These data 
 are very similar to the NCEP GFS PREPBUFR data, but they are available later than the GFS observation data, and have 
@@ -69,16 +69,16 @@ A data processing script is called in `get_ncep_gfs.sh` after downloading the da
 
     The binary data is saved into `<DATA_DIR_FOR_SCALE-LETKF>/external/ncepobs_gdas/`.
 
-    This script is dependent on following two decoder tools.
+    Two decoder tools are necessary for this script.
 1. [NCEP BUFRLIB](https://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/)
 2. fortran program dec_prepbufr (source available in [scale-letkf/scale/obs](https://github.com/gylien/scale-letkf/tree/master/scale/obs))
 
 `dec_prepbufr` need to be compiled *without -AVX option* : otherwise it cannot be run on the login node of OFP
 
-*The crutial bug fix was performed in 2019.3. The error in decoding virtual temperature was fixed. See the detail [here](https://github.com/gylien/scale-letkf/commit/3ad0aba7169037bcb4c9cf0e4c7fe17fe3778f94#diff-972592ed1fe45ba69df5ed75317fc650R173). 
+**There was an important bug fix in 2019.3. The error in decoding virtual temperature was fixed. See the detail [here](https://github.com/gylien/scale-letkf/commit/3ad0aba7169037bcb4c9cf0e4c7fe17fe3778f94#diff-972592ed1fe45ba69df5ed75317fc650R173).**
 
 
-### Automatic download
+## Automatic download
 
 As NOMAD website provides data of only latest two weeks, it is necessary to keep updating NCEP data necessary for boundary conditions and data assimilation. 
 
