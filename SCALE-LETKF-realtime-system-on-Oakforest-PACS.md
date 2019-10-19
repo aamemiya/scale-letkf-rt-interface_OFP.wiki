@@ -1,4 +1,3 @@
-## SCALE-LETKF realtime system on Oakforest-PACS
 
 ## Overview
 **SCALE-LETKF realtime system** is an experimental real-time weather forecast system for Japan area utilizing SCALE-LETKF with multiple domains.   
