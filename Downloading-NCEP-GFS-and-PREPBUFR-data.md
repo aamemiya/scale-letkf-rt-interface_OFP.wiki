@@ -6,8 +6,8 @@ No user registration is required.
 
 ### Prerequisite
 
-You need to have the path to wgrib2, GrADS and NCEP BUFRLIB. 
-See [sample environment variables](https://github.com/aamemiya/scale-letkf-rt-interface_OFP/source_example) for the example. 
+You need to have the path to wgrib2, GrADS and [NCEP BUFRLIB](https://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/). 
+See [sample environment variables](https://github.com/aamemiya/scale-letkf-rt-interface_OFP/blob/master/source_example). 
 
 ### NCEP GFS model data
 
@@ -53,7 +53,7 @@ There are several data processing scripts called in `get_ncep_gfs.sh` after down
 
     *See the resent change in `convert_prmsl.sh` due to [the GFS format change](https://www.weather.gov/media/notification/scn19-40gfs_v15_1.pdf) from 2019.6.12. See also [https://gitlab.com/scale-met/scale/issues/1297](https://gitlab.com/scale-met/scale/issues/1297). 
 
-    The GrADS-format data are saved into `<DATA_DIR_FOR_SCALE-LETKF>/data/ncepgfs_grads/`.
+    The GrADS-format data are saved into `<INTERFACE_TOP_DIR>/external/ncepgfs_grads/`.
 
 ### PREPBUFR decoder
 
@@ -67,22 +67,22 @@ A data processing script is called in `get_ncep_gfs.sh` after downloading the da
 
 - **`run/dec_prepbufr/convert.sh`: Decode BUFR data to generate a binary file for SCALE-LETKF**
 
-    The binary data is saved into `<DATA_DIR_FOR_SCALE-LETKF>/data/ncepobs_gdas/`.
+    The binary data is saved into `<DATA_DIR_FOR_SCALE-LETKF>/external/ncepobs_gdas/`.
 
     This script is dependent on following two decoder tools.
 1. [NCEP BUFRLIB](https://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/)
 2. fortran program dec_prepbufr (source available in [scale-letkf/scale/obs](https://github.com/gylien/scale-letkf/tree/master/scale/obs))
 
+`dec_prepbufr` need to be compiled *without -AVX option* : otherwise it cannot be run on the login node of OFP
+
 *The crutial bug fix was performed in 2019.3. The error in decoding virtual temperature was fixed. See the detail [here](https://github.com/gylien/scale-letkf/commit/3ad0aba7169037bcb4c9cf0e4c7fe17fe3778f94#diff-972592ed1fe45ba69df5ed75317fc650R173). 
 
 
-- **`run/plot/map`: generate a map of PREPBUFR observation distribution** (optional)
-
 ### Automatic download
 
-As NOMAD provides data of only latest two weeks, it is necessary to keep updating NCEP data necessary for boundary conditions and data assimilation. 
+As NOMAD website provides data of only latest two weeks, it is necessary to keep updating NCEP data necessary for boundary conditions and data assimilation. 
 
-Normally NCEP GFS data is updated around 4,10,16,22 UTC (13,19,1,7 JST) (about 4 hours delay from the reality). PREPBUFR data comes later, around 6, 12, 18, 0 UTC (15,21,3,9 JST) (about 6 hours delay). 
+Normally NCEP GFS data is updated around 4,10,16,22 UTC (13,19,1,7 JST) (about 4 hours delay from the reality). GDAS PREPBUFR data comes later, around 6, 12, 18, 0 UTC (15,21,3,9 JST) (about 6 hours delay). 
 The cron job for these scripts can be like:
 
 ~~~
