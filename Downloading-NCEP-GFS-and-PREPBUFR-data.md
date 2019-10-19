@@ -42,8 +42,7 @@ There are several data processing scripts called in `get_ncep_gfs.sh` after down
 
 - **`run/plot/plot.sh`: Plot the GFS analysis data**
 
-    The graphic files are saved into `YYYYMMDDHH/plot/`; in addition, they are also sent to a web server. Edit 
-    `web_host` and `web_remote_dir` in `run/plot/plot.sh` for the host name and destination directory of the web server.
+    The graphic files are saved into `ncepgfs/YYYYMMDDHH/plot/`.
     
 - **`run/grads_scale/convert.sh`: Conversion from the NCEP GFS grib2-format files to the GrADS-format files for 
   SCALE-LETKF input**
