@@ -20,10 +20,10 @@ under construction
 The initial time for the next analysis cycle is recorded in `admin_cycle.time` (format: YYYY-MM-DD HH).  
 The script `admin_cycle.sh` is dedicated to run a single 6-hour analysis.
 
-nohup admin_cycle.sh &> admin_cycle.log &
+     nohup admin_cycle.sh &> admin_cycle.log &
 
 ## Automatic run
 `auto_cycle.sh` is dedicated to the automatic realtime execution of domain 1 analysis cycle. 
 This automatically calls `admin_cycle.sh` recursively when observation and boundary data gets ready. 
 
-nohup auto_cycle.sh &> auto_cycle.log & 
+     nohup auto_cycle.sh &> auto_cycle.log & 
