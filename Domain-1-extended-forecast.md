@@ -1,5 +1,5 @@
-The extended forecast up to 5 days ahead can be performed separately from the main system. 
-This is currently displayed on [the demonstration screen](http://daweb.r-ccs27.riken.jp/~amemiya/scale/mapwall.php) in the lab room.
+The extended forecast up to 5 days ahead can be performed separately from the main system.   
+This forecast is currently displayed on [the demonstration screen](http://daweb.r-ccs27.riken.jp/~amemiya/scale/mapwall.php) in the lab room.
 
 ## Overview
 
