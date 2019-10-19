@@ -1,5 +1,6 @@
 ## Overview
 | | | |
+|  | Domain 1 | Domain 2 |
 | --- | --- | --- |
 | Target area | Japan | SW Japan |
 | Map projection | Lambert | Lambert |
@@ -12,15 +13,15 @@
 | Boundary data | [NCEP GFS analysis and forecast](Downloading-NCEP-GFS-and-PREPBUFR-data) | Domain 1 forecast (online)|
 
 ## Start a 6-hour analysis cycle from an existing initial condition
-The initial time for the next analysis cycle is recorded in `admin_cycle.time` (format: YYYY-MM-DD HH).  
-The script `admin_cycle.sh` is dedicated to run a single 6-hour analysis.
+The script `admin_cycle.sh` is dedicated to run a single forecast.  
+Specify initial time (format: YYYY-MM-DD HH:MM:SS).
 
      nohup admin_fcst_d1-2.sh "2019-10-10 00:00:00" &
 
-Progress is recorded in the log file `admin_fcst_d1-2.log`
+Progress is recorded in a log file `admin_fcst_d1-2.log`.
 
 ## Automatic run
-`auto_cycle.sh` is dedicated to the automatic realtime execution of domain 1 analysis cycle. 
-This automatically calls `admin_cycle.sh` recursively when observation and boundary data gets ready. 
+`auto_fcst_d1-2.sh` is dedicated to the automatic realtime execution of domain 1 and 2 forecasts. 
+This automatically calls `admin_fcst_d1-2.sh` recursively when the initial domain 1 analysis gets ready. 
 
      nohup auto_fcst_d1-2.sh &> auto_fcst_d1-2.log & 
