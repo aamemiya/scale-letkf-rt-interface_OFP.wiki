@@ -1,6 +1,5 @@
 ## Overview
 
-
 |  | Domain 1 | Domain 2 |
 | --- | --- | --- |
 | Target area | Japan | SW Japan |
