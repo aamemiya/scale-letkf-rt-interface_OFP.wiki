@@ -3,7 +3,12 @@ The data is automatically downloaded every 6 hours.
 
 Original data is available at NCEP NOMAD ([https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod](https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod)) in wgrib2 format. 
 No user registration is required.
-### NCEP GFS model data
+
+### Prerequisite
+
+You need to have the path to wgrib2, GrADS and NCEP BUFRLIB. 
+See [sample environment variables](https://github.com/aamemiya/scale-letkf-rt-interface_OFP/source_example) for the example. 
+
 ### NCEP GFS model data
 
 *(copyed from [Guo-Yuan Lien's description](https://github.com/aamemiya/scale-letkf-rt-interface/blob/previous/scale-letkf-rt/README.md))*
