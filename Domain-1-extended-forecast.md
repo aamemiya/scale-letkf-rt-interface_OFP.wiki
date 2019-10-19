@@ -27,5 +27,6 @@ Progress is recorded in a log file `admin_fcst_d1_ext.log`.
 `auto_fcst_d1_ext.sh` is dedicated to the automatic realtime execution of domain 1 extended forecasts. 
 This automatically calls `admin_fcst_d1.sh` recursively when the initial domain 1 analysis gets ready. 
 Specify initial time to start the forecast.  
-Multiple forecasts from different initial times can be performed simultaneously. In the case below, forecasts from `2019-10-10 00:00:00` and `2019-10-10 06:00:00` (or more) may start at almost the same time.
+Multiple forecasts from different initial times can be performed simultaneously. In the case below, forecasts from `2019-10-10 00:00:00` and `2019-10-10 06:00:00` (or more) may start at almost the same time.  
+
      nohup auto_fcst_d1_ext.sh "2019-10-10 00:00:00" &> auto_fcst_d1_ext.log & 
