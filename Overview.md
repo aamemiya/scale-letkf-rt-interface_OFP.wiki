@@ -12,7 +12,7 @@ HTML tools for quicklook and monitoring are available at
 
 | Domain | dx | Observation data | DA Cycle length | Initial/boundary data |
 | --- | --- | --- | --- |  --- | 
-| [D1](https://github.com/gylien/scale-letkf/wiki/realtime-D1-analysis-and-forecast) | 18 km | NCEP PREPBUFR | 6 hours | NCEP GFS |
+| [D1](Domain-1-analysis) | 18 km | NCEP PREPBUFR | 6 hours | NCEP GFS |
 | (D4) | 250 m | Phased Array Weather Radar | 30 sec | D3 forecast |
 
 * Forecasts
@@ -20,8 +20,8 @@ HTML tools for quicklook and monitoring are available at
 | Domain | dx | Forecast length | Member | Initial/boundary data |
 | --- | --- | --- |  --- |  --- | 
 | [D1](https://github.com/gylien/scale-letkf/wiki/realtime-D1-analysis-and-forecast) | 18 km | 5 days | 1 (mdet) | D1 analysis / NCEP GFS |
-| [D2](https://github.com/gylien/scale-letkf/wiki/realtime-D2-forecast)* | 6 km | 18 hours | 50 | D1 analysis |
-| [D3](https://github.com/gylien/scale-letkf/wiki/realtime-D3-forecast) | 1 km | 6 hours | 50 | D2 forecast |
+| [D2](Domain-1-&-2-forecast)* | 6 km | 18 hours | 50 | D1 analysis |
+| [D3](Domain-3-forecast) | 1 km | 6 hours | 50 | D2 forecast |
 | (D4) | 250 m | 30 min | 1 | D4 analysis / D3 forecast |
 
 \* D2 forecast is performed as an online-nesting system combined with D1.  
