@@ -14,7 +14,7 @@
 
 * Boundary data
 
-[NCEP GFS analysis and forecast data]() is used for the boundary condition.
+[NCEP GFS analysis and forecast data](Downloading-NCEP-GFS-and-PREPBUFR-data) is used for the boundary condition.
 
 ### Analysis cycle
 
