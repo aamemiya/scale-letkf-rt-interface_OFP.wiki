@@ -39,7 +39,7 @@ Current version
 ### SCALE-LETKF
 Branch [realtime_fcst_D1-3_ope](https://github.com/gylien/scale-letkf/tree/realtime_fcst_D1-3_ope) is currently used.  
 
-For the innermost domain for PAWR assimilation, branch [dacycle_OFP](https://github.com/gylien/scale-letkf/tree/dacycle_OFP) is developed. 
+For the innermost domain for realtime PAWR assimilation/forecast , branch [dacycle_OFP](https://github.com/gylien/scale-letkf/tree/dacycle_OFP) is developed. 
 
 ## Reference
 [Lien et al. 2017](https://www.jstage.jst.go.jp/article/sola/13/0/13_2017-001/_article/-char/ja/)
