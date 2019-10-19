@@ -10,7 +10,7 @@
 | vertical levels | 60 |
 | dt | 40 min |
 | Boundary data | [NCEP GFS analysis and forecast](Downloading-NCEP-GFS-and-PREPBUFR-data) |
-
+| Observation data | [NCEP PREPBUFR](Downloading-NCEP-GFS-and-PREPBUFR-data) |
 ## Initilization
 
 under construction
