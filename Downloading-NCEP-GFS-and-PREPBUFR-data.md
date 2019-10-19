@@ -1,9 +1,9 @@
-NCEP GFS and PREPBUFR data sets are currently used for SCALE-LETKF domain 1 as boundary conditions and observation. 
-6-hourly automatic download is necessary for realtime operation (see crontab_smp.txt).
+NCEP GFS and PREPBUFR data sets are necessary for generating the SCALE-LETKF analysis as boundary conditions and observation. 
+The data is automatically downloaded every 6 hours.
 
 Original data is available at NCEP NOMAD ([https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod](https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod)) in wgrib2 format. 
 No user registration is required.
-
+### NCEP GFS model data
 ### NCEP GFS model data
 
 *(copyed from [Guo-Yuan Lien's description](https://github.com/aamemiya/scale-letkf-rt-interface/blob/previous/scale-letkf-rt/README.md))*
