@@ -1,4 +1,4 @@
-NCEP GFS and PREPBUFR data sets are necessary for generating the SCALE-LETKF analysis as boundary conditions and observation. 
+*NCEP GFS* and *PREPBUFR* data sets are necessary for generating the SCALE-LETKF analysis as boundary conditions and observation. 
 The data is automatically downloaded every 6 hours.
 
 Original data is available at NCEP NOMAD ([https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod](https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod)) in wgrib2 format. 
