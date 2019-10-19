@@ -9,7 +9,7 @@
 | Model top | 28.8 km | 28.8 km |
 | vertical levels | 60 | 60 |
 | dt | 40 min | 40 min |
-| Forecast length | 24 hours |
+| Forecast length | 24 hours | 24 hours |
 | Boundary data | [NCEP GFS analysis and forecast](Downloading-NCEP-GFS-and-PREPBUFR-data) | Domain 1 forecast (online)|
 
 ## Start a 6-hour analysis cycle from an existing initial condition
