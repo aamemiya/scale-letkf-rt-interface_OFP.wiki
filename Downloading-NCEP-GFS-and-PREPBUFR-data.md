@@ -11,7 +11,7 @@ See [sample environment variables](https://github.com/aamemiya/scale-letkf-rt-in
 
 ## NCEP GFS model data
 
-*(copyed from [Guo-Yuan Lien's description](https://github.com/aamemiya/scale-letkf-rt-interface/blob/previous/scale-letkf-rt/README.md))*
+*(modified from [Guo-Yuan Lien's description](https://github.com/aamemiya/scale-letkf-rt-interface/blob/previous/scale-letkf-rt/README.md))*
 
 In `ncepgfs` directory, create a `mtime` file indicating the date and time (in UTC) of the completely downloaded data 
 (can be fake: the data do not need to be actually there); e.g.,
